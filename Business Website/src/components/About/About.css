@@ -1,0 +1,154 @@
+:root {
+  /* Background Color */
+  --primary-color: #990033;
+  --secondary-color: #ffc2b4;
+  --primary-nav-color: #e21056;
+  --primary-bg: rgb(153 0 51 / 14%);
+  --font-color: #b7b7b7;
+  --bg-color: #171717;
+  --bg-dark-color: #0c0b0b;
+  --white-color: #fdfffc;
+  --green-color: #0abf53;
+  --green-color-bg: rgb(10 191 83 / 17%);
+  --blue-color: #6168ff;
+  --blue-color-bg: rgb(97 104 255 / 9%);
+  --border-color-light: rgba(255, 255, 255, 0.2);
+  --box-shadow: 0 1rem 3rem rgb(0 0 0 / 12%);
+  --dark-layer-color: linear-gradient(to top, rgb(21 21 21 / 67%), rgb(23 23 23 / 17%));
+
+  /* Font Family */
+  --primary-font: 'Poppins', sans-serif;
+}
+
+/* 🌑 Main About Section */
+.About {
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--bg-color);
+}
+
+/* Header Section */
+.About .c1 .c1a {
+  font-family: var(--primary-font);
+}
+
+/* Top Description */
+.About .c1 .c2a p {
+  color: var(--font-color);
+}
+
+/* Card Title */
+.About .c2 .c2a h1 {
+  font-size: 30px;
+  color: white;
+  font-weight: 500;
+}
+
+/* Card Container */
+.About .c2 .c2a {
+  padding: 0 20px; /* 🟢 Added horizontal padding inside cards */
+}
+
+/* Card Paragraph */
+.About .c2 .c2a p {
+  color: var(--font-color);
+  width: 380px;
+  padding: 0 10px; /* 🟢 Added small padding from sides to avoid text touching edges */
+  text-align: center;
+}
+
+/* 🌐 Responsive Design */
+
+/* ✅ Large Tablets / Small Laptops */
+@media (max-width: 1024px) {
+  .About {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  .About .c1 .c1a .mainh {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .About .c1 .c2a p {
+    font-size: 1rem;
+    text-align: center;
+    width: 90%;
+  }
+
+  .About .c2 {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .About .c2a h1 {
+    font-size: 1.5rem;
+  }
+
+  .About  .c2a p {
+    font-size: 1rem;
+    width: 80%;
+  }
+}
+
+/* ✅ Tablets / Medium Screens */
+@media (max-width: 768px) {
+  .About .c2 {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .About .c2a {
+    width: 100%;
+  }
+
+  .About .c2a h1 {
+    font-size: 1.4rem;
+  }
+
+  .About .c2a p {
+    width: 90%;
+    font-size: 0.95rem;
+  }
+
+  .About .c1 .c1a .mainh {
+    font-size: 1.8rem;
+  }
+
+  .About .c1 .c2a p {
+    font-size: 0.95rem;
+  }
+}
+
+/* ✅ Mobile Phones */
+@media (max-width: 480px) {
+  .About {
+    padding: 40px 10px;
+  }
+
+  .About .c1 .c1a .mainh {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .About .c1 .c2a p {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .About .c2a h1 {
+    font-size: 1.2rem;
+  }
+
+  .About .c2 .c2a p {
+    width: 95%;
+    font-size: 0.9rem;
+    padding: 0 8px; /* keep a little spacing for small screens */
+  }
+
+  .About .img {
+    width: 60px !important;
+    font-size: 2.5rem !important;
+  }
+}

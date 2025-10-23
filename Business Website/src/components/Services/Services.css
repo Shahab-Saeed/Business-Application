@@ -1,0 +1,152 @@
+:root {
+  /* Background Color */
+  --primary-color: #990033;
+  --secondary-color: #ffc2b4;
+  --primary-nav-color: #e21056;
+  --primary-bg: rgb(153 0 51 / 14%);
+  --font-color: #b7b7b7;
+  --bg-color: #171717;
+  --bg-dark-color: #0c0b0b;
+  --white-color: #fdfffc;
+  --green-color: #0abf53;
+  --green-color-bg: rgb(10 191 83 / 17%);
+  --blue-color: #6168ff;
+  --blue-color-bg: rgb(97 104 255 / 9%);
+  --border-color-light: rgba(255, 255, 255, 0.2);
+  --box-shadow: 0 1rem 3rem rgb(0 0 0 / 12%);
+  --dark-layer-color: linear-gradient(to top, rgb(21 21 21 / 67%), rgb(23 23 23 / 17%));
+
+  /* Font Family */
+  --primary-font: 'Poppins', sans-serif;
+}
+
+
+.services-section {
+   margin: 0;
+   padding: 0;
+   border: none;
+  width: 100%;
+  /* height: 100vh; full screen height */
+  display: flex;
+  /* flex-direction: column; */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+  background-image: url("../../assets/banner/banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  animation: bgMove 13s ease-in-out infinite alternate;
+}
+
+/* Background animation (slow and smooth) */
+@keyframes bgMove {
+  0% {
+    background-position: center;
+    transform: scale(1);
+  }
+  50% {
+    background-position: top right;
+    transform: scale(1.05);
+  }
+  100% {
+    background-position: bottom left;
+    transform: scale(1);
+  }
+}
+
+/* Text styling */
+
+/* Optional dark overlay for better readability */
+.services-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: rgba(0,0,0,0.4); */
+  z-index: 1;
+}
+
+.services-section .upperchild{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.services-section .upperchild .mainh h1{
+    font-size: 35px;
+    font-weight: 600;
+    font-family: var(--primary-font);
+}
+
+.services-section .upperchild p{
+    color: var(--font-color);
+    font-size: 16px;
+    font-family: var(--primary-font);
+    width: 700px;
+    margin-top: 30px;
+}
+
+.services-section .lowerchild{
+display: flex;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.services-section .lowerchild .lc1{
+    background: var(--bg-color);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    justify-content: space-evenly;
+    padding: 0px 30px;
+    /* gap: 10px; */
+}
+.services-section .lowerchild .lc1 .lc1a .lc1ab{
+    font-size: 50px;
+    color: var(--font-color);
+    font-weight: bold;
+}
+.services-section .lowerchild .lc1 .lc1b h1{
+    font-size: 25px;
+    font-weight: 500;
+    text-align: start;
+    margin-bottom: 15px;
+
+}
+
+.services-section .lowerchild .lc1 .lc1c p{
+    color: var(--font-color);
+    font-size: 14px;
+    text-align: start;
+    margin-bottom: 40px;
+}
+
+.services-section .lowerchild .lc1 .lc1d p{
+    font-size: 14px;
+    font-weight: 500;
+    text-align: start;
+    margin-bottom: 20px;
+    
+}
+
+@media screen and (max-width:720px) {
+
+    .services-section .upperchild{
+        padding-top: 30px;
+    }
+ .services-section .upperchild .mainh h1{
+    font-size: 20px;
+   
+}
+
+}

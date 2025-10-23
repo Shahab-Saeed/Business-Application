@@ -1,0 +1,128 @@
+/* ===== Base Layout ===== */
+
+
+:root {
+  /* Background Color */
+  --primary-color: #990033;
+  --secondary-color: #ffc2b4;
+  --primary-nav-color: #e21056;
+  --primary-bg: rgb(153 0 51 / 14%);
+  --font-color: #b7b7b7;
+  --bg-color: #171717;
+  --bg-dark-color: #0c0b0b;
+  --white-color: #fdfffc;
+  --green-color: #0abf53; 
+  --green-color-bg: rgb(10 191 83 / 17%);
+  --blue-color: #6168ff; 
+  --blue-color-bg: rgb(97 104 255 / 9%);
+  --border-color-light: rgba(255, 255, 255, 0.2);  
+  --box-shadow: 0 1rem 3rem rgb(0 0 0 / 12%);
+  --dark-layer-color: linear-gradient(to top, rgb(21 21 21 / 67%), rgb(23 23 23 / 17%));
+
+  /* Font Family */
+  --primary-font: 'Poppins', sans-serif;
+}
+
+.nav-links li {
+  cursor: pointer;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: var(--primary-nav-color); /* pink/red hover */
+}
+
+/* 🔴 Active link color */
+.nav-links li.active {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+.header {
+  width: 100%;
+  /* background-color: black; */
+  background-color: var(--bg-color);
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+
+}
+
+/* ===== Logo ===== */
+.nav-logo img {
+  width: 130px;
+  height: auto;
+}
+
+/* ===== Desktop Menu ===== */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  transition: all 0.3s ease;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 18px;
+  position: relative;
+}
+
+.nav-links li:hover {
+  color: #ccc;
+}
+
+/* ===== Hamburger ===== */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 25px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    z-index: 1001;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    height: 100vh;
+    width: 50%;
+    background-color: #111;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 100px 25px;
+    gap: 25px;
+    transition: left 0.4s ease;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  .nav-links.open {
+    left: 0;
+  }
+
+  .nav-links li {
+    width: 100%;
+    padding-bottom: 10px;
+    border-bottom: 1px solid white;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+}

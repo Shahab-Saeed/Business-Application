@@ -1,0 +1,247 @@
+:root {
+    /* Background Color */
+    --primary-color: #990033;
+    --secondary-color: #ffc2b4;
+    --primary-nav-color: #e21056;
+    --primary-bg: rgb(153 0 51 / 14%);
+    --font-color: #b7b7b7;
+    --bg-color: #171717;
+    --bg-dark-color: #0c0b0b;
+    --white-color: #fdfffc;
+    --green-color: #0abf53;
+    --green-color-bg: rgb(10 191 83 / 17%);
+    --blue-color: #6168ff;
+    --blue-color-bg: rgb(97 104 255 / 9%);
+    --border-color-light: rgba(255, 255, 255, 0.2);
+    --box-shadow: 0 1rem 3rem rgb(0 0 0 / 12%);
+    --dark-layer-color: linear-gradient(to top, rgb(21 21 21 / 67%), rgb(23 23 23 / 17%));
+
+    /* Font Family */
+    --primary-font: 'Poppins', sans-serif;
+}
+
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+    width: 100%;
+    padding: 80px 100px;
+    background-color: var(--bg-color, #171717);
+    flex-wrap: wrap;
+    /* for responsiveness */
+}
+
+/* ===== Left Side ===== */
+.contact .about-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.contact .image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+}
+
+.contact .small-img {
+    position: absolute;
+    top: -70px;
+    right: -150px;
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+    /* 🟢 Send it behind */
+}
+
+.contact .main-img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 2;
+    /* 🟢 Keep main image on top */
+}
+
+.contact .small-img {
+    opacity: 0.8;
+    filter: brightness(0.9);
+}
+
+
+
+
+/* ===== Right Side ===== */
+.contact .about-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    max-width: 500px;
+}
+
+.contact .main-heading {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: white;
+    /* margin-bottom: -25px; */
+}
+.contact  .about-right input{
+  background: #000;
+  padding: 10px 15px;
+  border: 1px solid white;
+  border-radius: 6px;
+  color: white;
+}
+
+.contact .about-right textarea{
+ background: #000;
+  padding: 10px 15px;
+  border: 1px solid white;
+  border-radius: 6px;
+  color: white;
+
+}
+
+
+.contact  .about-right input:hover{
+  border: 1px solid var(--primary-color);
+}
+
+.contact  .about-right textarea:hover{
+  border: 1px solid var(--primary-color);
+}
+/* Info Section (image + text) */
+.contact .info-box,
+.info-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    /* padding: 15px; */
+    border-radius: 12px;
+
+}
+
+.contact .info-box-main {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.contact .info-text {
+    font-size: 1rem;
+    color: var(--font-color, #b7b7b7);
+}
+
+/* ===== Responsive Design ===== */
+
+
+@media (max-width: 1200px) {
+    .contact .main-heading {
+        font-size: 26px;
+    }
+
+  
+}
+
+@media (max-width: 1024px) {
+    .contact .contact {
+        padding: 60px 50px;
+        gap: 3rem;
+    }
+
+    .contact .main-heading {
+        font-size: 20px;
+    }
+
+  
+}
+
+@media (max-width: 872px) {
+    .contact .contact {
+        padding: 60px 50px;
+        gap: 3rem;
+    }
+
+    .contact .main-heading {
+        font-size: 16px;
+    }
+
+  
+
+    .contact .info-text {
+        font-size: 12px;
+    }
+
+    
+}
+
+@media (max-width: 768px) {
+     .contact {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 30px;
+    }
+
+    .contact .about-left,
+    .about-right {
+        width: 100%;
+    }
+
+    .contact .image-wrapper {
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .contact .small-img {
+        top: 10px;
+        right: -15px;
+        width: 120px;
+    }
+
+ 
+
+    .contact .main-heading {
+        /* font-size: 1.8rem; */
+        display: none;
+    }
+
+    .contact .main-heading2{
+      display: block;
+      font-size: 2.3rem;
+    font-weight: 700;
+    color: white;
+    }
+
+    .contact .info-box {
+        flex-direction: column;
+    }
+}
+
+
+ @media (max-width: 480px) {
+    .contact {
+        padding: 40px 20px;
+    }
+
+    .main-heading {
+        font-size: 14px;
+    }
+
+  
+
+    .small-img {
+        display: none;
+        /* hide small img on very small screens */
+ }
+
+  
+}    
